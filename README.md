@@ -4,7 +4,7 @@ An internal assistant that answers employees' policy questions **only from appro
 company documents**, shows the document and section it used, and says clearly when
 the answer isn't in the documents.
 
-Week 3 project (RAG Knowledge Management Product). **Status: working app, evaluated (32 questions) and experiments done. Results: [evaluation sheet](evals/casino-knowledge-assistant-evaluation.xlsx), [experiments](docs/casino-knowledge-assistant-07-experiment-results.md).**
+A retrieval-augmented generation (RAG) knowledge-management product. **Status: working app, evaluated (32 questions) and experiments done. Results: [evaluation sheet](evals/casino-knowledge-assistant-evaluation.xlsx), [experiments](docs/casino-knowledge-assistant-07-experiment-results.md).**
 
 **Start here:** [Product document](docs/casino-knowledge-assistant-01-product-document.md) (problem, users, scope, architecture, decisions, risks, limitations, next steps)
 

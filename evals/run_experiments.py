@@ -1,4 +1,4 @@
-"""RAG experiments (Week 3 brief): chunk size, top 3 vs top 5, and what happens without the version filter.
+"""RAG experiments (project brief): chunk size, top 3 vs top 5, and what happens without the version filter.
 
     .venv/bin/python -m evals.run_experiments
 

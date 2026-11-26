@@ -1,4 +1,4 @@
-"""Build the evaluation sheet (Week 3 brief) from a results run.
+"""Build the evaluation sheet (project brief) from a results run.
 
     .venv/bin/python -m evals.make_sheet --run baseline
 
